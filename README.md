@@ -69,89 +69,89 @@ The global Multi-Factor Authentication (MFA) and 2FA market is estimated at **$1
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)** [![GitHub stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
+- **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)** [![GitHub_Stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
   Lightweight open-source Bitwarden-compatible server written in Rust supporting TOTP, WebAuthn/FIDO2 security keys, YubiKey OTP, and Duo MFA.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise open-source Identity and Access Management (IAM) platform with native WebAuthn/Passkey MFA, TOTP/HOTP, conditional 2FA flows, and step-up authentication.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Lightweight open-source authentication and authorization server providing TOTP, WebAuthn/FIDO2 security keys, and Duo Push 2FA in front of reverse proxies.
 
-- **[KeePassXC](https://github.com/keepassxreboot/keepassxc)** [![GitHub stars](https://img.shields.io/github/stars/keepassxreboot/keepassxc?style=social&color=white)](https://github.com/keepassxreboot/keepassxc/stargazers)  
+- **[KeePassXC](https://github.com/keepassxreboot/keepassxc)** [![GitHub_Stars](https://img.shields.io/github/stars/keepassxreboot/keepassxc?style=social&color=white)](https://github.com/keepassxreboot/keepassxc/stargazers)  
   Cross-platform open-source password manager featuring built-in TOTP generation, YubiKey challenge-response database unlocking, and browser integration.
 
-- **[Ente Auth](https://github.com/ente-io/ente)** [![GitHub stars](https://img.shields.io/github/stars/ente-io/ente?style=social&color=white)](https://github.com/ente-io/ente/stargazers)  
+- **[Ente Auth](https://github.com/ente-io/ente)** [![GitHub_Stars](https://img.shields.io/github/stars/ente-io/ente?style=social&color=white)](https://github.com/ente-io/ente/stargazers)  
   Open-source, end-to-end encrypted 2FA authenticator app with cross-platform sync across iOS, Android, Web, Windows, macOS, and Linux.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible open-source Identity Provider featuring built-in TOTP, WebAuthn device registration, Duo authenticator stages, and conditional MFA policy bindings.
 
-- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source authentication solution offering built-in MFA with TOTP, SMS/Email OTP, and extensible session management.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native, headless user management system supporting TOTP, WebAuthn/FIDO2 hardware keys, passkeys, and backup recovery codes via customizable flows.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   Open-source UI-first Identity and Access Management (IAM) / SSO platform with built-in TOTP, SMS/Email 2FA, and WebAuthn support.
 
-- **[Aegis Authenticator](https://github.com/beemdevelopment/Aegis)** [![GitHub stars](https://img.shields.io/github/stars/beemdevelopment/Aegis?style=social&color=white)](https://github.com/beemdevelopment/Aegis/stargazers)  
+- **[Aegis Authenticator](https://github.com/beemdevelopment/Aegis)** [![GitHub_Stars](https://img.shields.io/github/stars/beemdevelopment/Aegis?style=social&color=white)](https://github.com/beemdevelopment/Aegis/stargazers)  
   Free, secure, and open-source 2FA authenticator app for Android featuring encrypted vaults, biometric unlock, custom icons, and TOTP/HOTP/Steam support.
 
-- **[Hanko](https://github.com/teamhanko/hanko)** [![GitHub stars](https://img.shields.io/github/stars/teamhanko/hanko?style=social&color=white)](https://github.com/teamhanko/hanko/stargazers)  
+- **[Hanko](https://github.com/teamhanko/hanko)** [![GitHub_Stars](https://img.shields.io/github/stars/teamhanko/hanko?style=social&color=white)](https://github.com/teamhanko/hanko/stargazers)  
   Open-source passkey-first authentication backend and web components built around FIDO2/WebAuthn and email passcode verification.
 
-- **[Stratum (Authenticator Pro)](https://github.com/stratumauth/app)** [![GitHub stars](https://img.shields.io/github/stars/stratumauth/app?style=social&color=white)](https://github.com/stratumauth/app/stargazers)  
+- **[Stratum (Authenticator Pro)](https://github.com/stratumauth/app)** [![GitHub_Stars](https://img.shields.io/github/stars/stratumauth/app?style=social&color=white)](https://github.com/stratumauth/app/stargazers)  
   Open-source two-factor authentication app for Android supporting TOTP, HOTP, mOTP, and encrypted backups with Wear OS companion support.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   All-in-one Rust identity platform enforcing phishing-resistant WebAuthn/Passkeys by default without legacy SMS/TOTP weaknesses.
 
-- **[Google Authenticator PAM (`google-authenticator-libpam`)](https://github.com/google/google-authenticator-libpam)** [![GitHub stars](https://img.shields.io/github/stars/google/google-authenticator-libpam?style=social&color=white)](https://github.com/google/google-authenticator-libpam/stargazers)  
+- **[Google Authenticator PAM (`google-authenticator-libpam`)](https://github.com/google/google-authenticator-libpam)** [![GitHub_Stars](https://img.shields.io/github/stars/google/google-authenticator-libpam?style=social&color=white)](https://github.com/google/google-authenticator-libpam/stargazers)  
   Official open-source Pluggable Authentication Module (PAM) enabling TOTP/HOTP two-factor authentication for SSH logins, `sudo`, and Linux console sessions.
 
-- **[SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn)** [![GitHub stars](https://img.shields.io/github/stars/MasterKale/SimpleWebAuthn?style=social&color=white)](https://github.com/MasterKale/SimpleWebAuthn/stargazers)  
+- **[SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn)** [![GitHub_Stars](https://img.shields.io/github/stars/MasterKale/SimpleWebAuthn?style=social&color=white)](https://github.com/MasterKale/SimpleWebAuthn/stargazers)  
   Leading TypeScript/JavaScript library suite (`@simplewebauthn/server` & `@simplewebauthn/browser`) simplifying FIDO2/WebAuthn passkey and security key implementation.
 
-- **[PyOTP](https://github.com/pyauth/pyotp)** [![GitHub stars](https://img.shields.io/github/stars/pyauth/pyotp?style=social&color=white)](https://github.com/pyauth/pyotp/stargazers)  
+- **[PyOTP](https://github.com/pyauth/pyotp)** [![GitHub_Stars](https://img.shields.io/github/stars/pyauth/pyotp?style=social&color=white)](https://github.com/pyauth/pyotp/stargazers)  
   Foundational open-source Python library for generating and verifying RFC 4226 (HOTP) and RFC 6238 (TOTP) multi-factor authentication codes.
 
-- **[go-webauthn (`webauthn`)](https://github.com/go-webauthn/webauthn)** [![GitHub stars](https://img.shields.io/github/stars/go-webauthn/webauthn?style=social&color=white)](https://github.com/go-webauthn/webauthn/stargazers)  
+- **[go-webauthn (`webauthn`)](https://github.com/go-webauthn/webauthn)** [![GitHub_Stars](https://img.shields.io/github/stars/go-webauthn/webauthn?style=social&color=white)](https://github.com/go-webauthn/webauthn/stargazers)  
   Comprehensive, FIDO2-compliant open-source WebAuthn library for Go backends supporting attestation, assertion, and passkey credential management.
 
-- **[privacyIDEA](https://github.com/privacyidea/privacyidea)** [![GitHub stars](https://img.shields.io/github/stars/privacyidea/privacyidea?style=social&color=white)](https://github.com/privacyidea/privacyidea/stargazers)  
+- **[privacyIDEA](https://github.com/privacyidea/privacyidea)** [![GitHub_Stars](https://img.shields.io/github/stars/privacyidea/privacyidea?style=social&color=white)](https://github.com/privacyidea/privacyidea/stargazers)  
   Modular, enterprise-grade open-source MFA server supporting TOTP, HOTP, FIDO2/WebAuthn, YubiKeys, SMS/Email gateways, and integration with FreeRADIUS, PAM, and Keycloak.
 
-- **[libfido2 (Yubico)](https://github.com/Yubico/libfido2)** [![GitHub stars](https://img.shields.io/github/stars/Yubico/libfido2?style=social&color=white)](https://github.com/Yubico/libfido2/stargazers)  
+- **[libfido2 (Yubico)](https://github.com/Yubico/libfido2)** [![GitHub_Stars](https://img.shields.io/github/stars/Yubico/libfido2?style=social&color=white)](https://github.com/Yubico/libfido2/stargazers)  
   Low-level C library and CLI tools (`fido2-token`, `fido2-assert`) communicating with FIDO2 devices over USB and NFC.
 
-- **[2FAS Auth](https://github.com/twofas/2fas-android)** [![GitHub stars](https://img.shields.io/github/stars/twofas/2fas-android?style=social&color=white)](https://github.com/twofas/2fas-android/stargazers)  
+- **[2FAS Auth](https://github.com/twofas/2fas-android)** [![GitHub_Stars](https://img.shields.io/github/stars/twofas/2fas-android?style=social&color=white)](https://github.com/twofas/2fas-android/stargazers)  
   Open-source, privacy-first two-factor authentication mobile app and browser extension with offline TOTP/HOTP generation and encrypted backups.
 
-- **[OTPAuth](https://github.com/hectorm/otpauth)** [![GitHub stars](https://img.shields.io/github/stars/hectorm/otpauth?style=social&color=white)](https://github.com/hectorm/otpauth/stargazers)  
+- **[OTPAuth](https://github.com/hectorm/otpauth)** [![GitHub_Stars](https://img.shields.io/github/stars/hectorm/otpauth?style=social&color=white)](https://github.com/hectorm/otpauth/stargazers)  
   Zero-dependency JavaScript/TypeScript library implementing HOTP and TOTP generation, validation, and `otpauth://` URI parsing across Node.js, Deno, and browsers.
 
-- **[webauthn-rs](https://github.com/kanidm/webauthn-rs)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/webauthn-rs?style=social&color=white)](https://github.com/kanidm/webauthn-rs/stargazers)  
+- **[webauthn-rs](https://github.com/kanidm/webauthn-rs)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/webauthn-rs?style=social&color=white)](https://github.com/kanidm/webauthn-rs/stargazers)  
   Memory-safe, security-audited WebAuthn implementation written in Rust for high-assurance server-side FIDO2 and passkey verification.
 
-- **[pam-u2f (Yubico)](https://github.com/Yubico/pam-u2f)** [![GitHub stars](https://img.shields.io/github/stars/Yubico/pam-u2f?style=social&color=white)](https://github.com/Yubico/pam-u2f/stargazers)  
+- **[pam-u2f (Yubico)](https://github.com/Yubico/pam-u2f)** [![GitHub_Stars](https://img.shields.io/github/stars/Yubico/pam-u2f?style=social&color=white)](https://github.com/Yubico/pam-u2f/stargazers)  
   Open-source PAM module allowing Linux and macOS systems to enforce FIDO U2F and FIDO2 hardware security key authentication for SSH, login, and `sudo`.
 
-- **[py_webauthn (Duo Labs)](https://github.com/duo-labs/py_webauthn)** [![GitHub stars](https://img.shields.io/github/stars/duo-labs/py_webauthn?style=social&color=white)](https://github.com/duo-labs/py_webauthn/stargazers)  
+- **[py_webauthn (Duo Labs)](https://github.com/duo-labs/py_webauthn)** [![GitHub_Stars](https://img.shields.io/github/stars/duo-labs/py_webauthn?style=social&color=white)](https://github.com/duo-labs/py_webauthn/stargazers)  
   Pythonic open-source library for implementing FIDO2/WebAuthn registration and authentication ceremonies on Python servers.
 
-- **[LinOTP](https://github.com/LinOTP/LinOTP)** [![GitHub stars](https://img.shields.io/github/stars/LinOTP/LinOTP?style=social&color=white)](https://github.com/LinOTP/LinOTP/stargazers)  
+- **[LinOTP](https://github.com/LinOTP/LinOTP)** [![GitHub_Stars](https://img.shields.io/github/stars/LinOTP/LinOTP?style=social&color=white)](https://github.com/LinOTP/LinOTP/stargazers)  
   Open-source enterprise two-factor authentication management platform supporting OATH TOTP/HOTP, push tokens, YubiKeys, and RADIUS/PAM plugins.
 
-- **[Duo Unix (`duo_unix`)](https://github.com/duosecurity/duo_unix)** [![GitHub stars](https://img.shields.io/github/stars/duosecurity/duo_unix?style=social&color=white)](https://github.com/duosecurity/duo_unix/stargazers)  
+- **[Duo Unix (`duo_unix`)](https://github.com/duosecurity/duo_unix)** [![GitHub_Stars](https://img.shields.io/github/stars/duosecurity/duo_unix?style=social&color=white)](https://github.com/duosecurity/duo_unix/stargazers)  
   Open-source PAM and `login_duo` integration enabling two-factor authentication for Unix/Linux SSH sessions.
 
 ### ✨ Additional Strong Open-Source Options
 
-- **[FreeOTP](https://github.com/freeotp/freeotp-android)** [![GitHub stars](https://img.shields.io/github/stars/freeotp/freeotp-android?style=social&color=white)](https://github.com/freeotp/freeotp-android/stargazers) — Red Hat's open-source Android and iOS two-factor authenticator supporting standard HOTP and TOTP tokens.
+- **[FreeOTP](https://github.com/freeotp/freeotp-android)** [![GitHub_Stars](https://img.shields.io/github/stars/freeotp/freeotp-android?style=social&color=white)](https://github.com/freeotp/freeotp-android/stargazers) — Red Hat's open-source Android and iOS two-factor authenticator supporting standard HOTP and TOTP tokens.
 - **[oathtool (OATH Toolkit)](https://gitlab.com/oath-toolkit/oath-toolkit)** — Command-line TOTP/HOTP generation, C libraries (`liboath`), and PAM integration on Linux systems.
-- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers) — Industry-standard open-source RADIUS server for bridging VPN and network equipment logins to backend OTP/MFA engines like privacyIDEA.
+- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers) — Industry-standard open-source RADIUS server for bridging VPN and network equipment logins to backend OTP/MFA engines like privacyIDEA.
 
 
 
